@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>متجر الأصالة | منتجات مغربية أصلية</title>
+<meta name="description" content="متجر الأصالة لبيع أملو، زيت أركان، زيوت طبيعية وزعفران مغربي أصلي بأثمنة معقولة.">
+
+<style>
+/* ===== الخلفية ===== */
+body{
+  margin:0;
+  font-family:Tahoma, Arial, sans-serif;
+  background:url("background.jpg") center/cover no-repeat fixed;
+  color:#222;
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.45);
+  z-index:-1;
+}
+
+/* ===== عناصر عامة ===== */
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:40px 20px;
+}
+.section-title{
+  text-align:center;
+  font-size:2em;
+  margin-bottom:30px;
+  color:#fff;
+}
+.box{
+  background:#fff;
+  border-radius:12px;
+  padding:30px;
+  box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+/* ===== Header ===== */
+header{
+  text-align:center;
+  padding:60px 20px;
+  color:#fff;
+}
+header h1{
+  font-size:3em;
+}
+header p{
+  font-size:1.2em;
+  margin-top:10px;
+}
+
+/* ===== Navigation ===== */
+nav{
+  background:#000;
+  text-align:center;
+  padding:10px;
+}
+nav a{
+  color:#fff;
+  margin:0 15px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+/* ===== Products ===== */
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+.product{
+  background:#fff;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 6px 18px rgba(0,0,0,.15);
+  position:relative;
+}
+.product img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+.product-content{
+  padding:20px;
+}
+.price{
+  font-weight:bold;
+  color:#8b5a00;
+  margin-top:10px;
+}
+.badge{
+  position:absolute;
+  top:10px;
+  right:10px;
+  background:#d35400;
+  color:#fff;
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:.8em;
+}
+
+/* ===== Rating ===== */
+.rating{
+  text-align:center;
+  font-size:1.3em;
+  margin:20px 0;
+  color:#ffd700;
+}
+
+/* ===== WhatsApp Button ===== */
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  left:20px;
+  background:#25d366;
+  color:#fff;
+  padding:15px 20px;
+  border-radius:50px;
+  font-weight:bold;
+  text-decoration:none;
+  box-shadow:0 5px 15px rgba(0,0,0,.3);
+  z-index:999;
+}
+
+/* ===== Footer ===== */
+footer{
+  background:#000;
+  color:#ccc;
+  text-align:center;
+  padding:25px;
+  margin-top:50px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>متجر الأصالة</h1>
+  <p>منتوجات مغربية أصلية 🇲🇦 • جودة مضمونة • ثقة بلا خداع</p>
+</header>
+
+<nav>
+  <a href="#products">المنتوجات</a>
+  <a href="#why">علاش حنا؟</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact">تواصل معنا</a>
+</nav>
+
+<!-- ⭐ RATING -->
+<div class="rating">
+⭐⭐⭐⭐⭐ 4.9/5 من أكثر من 500 زبون راضي
+</div>
+
+<!-- PRODUCTS -->
+<div class="container" id="products">
+<h2 class="section-title">منتوجاتنا</h2>
+
+<div class="products">
+
+<div class="product">
+<span class="badge">🔥 الأكثر مبيعاً</span>
+<img src="amlou1kg.jpg">
+<div class="product-content">
+<h3>أملو بلدي 1KG</h3>
+<p>أملو تقليدي باللوز الحر، زيت أركان والعسل الطبيعي.</p>
+<div class="price">200 درهم</div>
+</div>
+</div>
+
+<div class="product">
+<img src="argan1l.jpg">
+<div class="product-content">
+<h3>زيت أركان 1 لتر</h3>
+<p>معصور تقليدياً، صالح للأكل والتجميل.</p>
+<div class="price">600 درهم</div>
+</div>
+</div>
+
+<div class="product">
+<span class="badge">⭐ موصى به</span>
+<img src="zayt3oud.jpg">
+<div class="product-content">
+<h3>زيت العود 1 لتر</h3>
+<p>زيت طبيعي بجودة عالية.</p>
+<div class="price">70 درهم</div>
+</div>
+</div>
+
+<div class="product">
+<img src="saffron.jpg">
+<div class="product-content">
+<h3>زعفران حر</h3>
+<p>زعفران تالوين أصلي.</p>
+<div class="price">40 درهم / الغرام</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- WHY US -->
+<div class="container" id="why">
+<h2 class="section-title">علاش تختار متجر الأصالة؟</h2>
+<div class="box">
+✔ منتوجات أصلية 100% <br>
+✔ أثمنة معقولة ومنافسة <br>
+✔ توصيل سريع لجميع المدن <br>
+✔ تعامل صادق بلا خداع <br>
+✔ رضا الزبون هو الأولوية
+</div>
+</div>
+
+<!-- FAQ -->
+<div class="container" id="faq">
+<h2 class="section-title">الأسئلة الشائعة</h2>
+<div class="box">
+❓ واش المنتوجات أصلية؟<br>
+✔ نعم، كنخدمو مباشرة مع المنتجين.<br><br>
+
+❓ شحال مدة التوصيل؟<br>
+✔ من 24 حتى 72 ساعة حسب المدينة.
+</div>
+</div>
+
+<!-- CONTACT -->
+<div class="container" id="contact">
+<h2 class="section-title">تواصل معنا</h2>
+<div class="box">
+📞 واتساب / هاتف: <strong>+212621520238</strong><br>
+🚚 توصيل لجميع المدن المغربية
+</div>
+</div>
+
+<footer>
+© 2025 متجر الأصالة – جودة وثقة
+</footer>
+
+<a class="whatsapp" href="https://wa.me/212621520238" target="_blank">
+💬 اطلب عبر واتساب
+</a>
+
+</body>
+</html>
